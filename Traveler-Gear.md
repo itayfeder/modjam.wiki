@@ -42,4 +42,4 @@ crafting recipe for the ender reflector
 
 crafting recipe for the headlight
 
-![Crafting recipe ](https://imgur.com/EdkEsw3)
+![Crafting recipe ](https://imgur.com/EdkEsw3.png)
