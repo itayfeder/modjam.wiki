@@ -7,9 +7,13 @@
 
 The traveler gear is accustomed to help the player traverse the terrain, and be more effective at attacking mobs and monsters the player will encounter on their travels.
 
-* The climber boots:  
-These majestic things let you climb on walls.  
-They can save you from dangerous situations like falling off a cliff by just sticking to the wall and starting to climb.
-Normally, the climber boots will give the player a vertical speed of 0.19 bpt but using the sugar rush, the player can accelerate themselves to much grater speeds, below is a graph that describes the speed of the player over 1.5 seconds of climbing
+* The Climber Boots:  
+Made of Badass Leather and Heavy Crampons, these majestic boots let you climb on walls.  
+They are a great aid if you want to climb those pesky mountains or wanna save yourself from a deadly fall.  
+
+
+Climber Boots will give a vertical speed of 0.19 BlocksPerTick.  
+When under the effect of sugar rush, you could climb up walls even faster !
+Below is a graph that describes the speed of the player over 1.5 seconds of climbing
 
 ![](https://imgur.com/xtW6VCz.png)
