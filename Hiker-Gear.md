@@ -1,4 +1,4 @@
-# Hiker Gear  
+### Obtaining Hiker Gear  
 ![](https://i.imgur.com/v2aGVWW.png)  
 Hiker Gear is obtained when first logging in with the Camping Craze mod.  
 Hiker Gear is unique and uncraftable, so make sure to take care of it.  
