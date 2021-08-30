@@ -20,4 +20,4 @@ The climber boots can only be obtained from the camper villager and cannot be cr
 The functionality of the swimmer trunks is much simpler than the climber boots.
 the swimmer trunks just grant the effect of dolphins grace I, and conduit power I, helping the player swim faster and being more effective underwater overall
 
-![Crafting recipe](https://imgur.com/0NccDLF)
+![Crafting recipe](https://imgur.com/0NccDLF.png)
