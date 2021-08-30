@@ -1,4 +1,4 @@
-![banner](https://i.imgur.com/TuaMnRK.png)  
+![banner](https://i.imgur.com/tu6drPR.png)  
 
 ### Obtaining  
 
