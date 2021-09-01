@@ -25,7 +25,7 @@ crafting recipe for the swimmer trunks
 ![Crafting recipe](https://imgur.com/0NccDLF.png)
 
 * ### The bear chestplate
-Like the swimmer trunks, the functionality of the bear chestplate is fairly simple, it grants the player strength III and makes them immune to frostbite damage. to craft the bear chestplate, a special item must be obtained, called the "bear fur". you can get that from shearing a bear, although doing that will instantly anger it so be careful! 
+Like the swimmer trunks, the functionality of the bear chestplate is fairly simple, it grants the player strength boost equal to strength III effect and makes the player immune to frostbite damage. to craft the bear chestplate, a special item must be obtained, called the "bear fur". you can get that from shearing a bear, although doing that will instantly anger it so be careful! 
 
 crafting recipe for the bear chestplate
 
