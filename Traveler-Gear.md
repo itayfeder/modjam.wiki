@@ -12,7 +12,7 @@ These majestic things let you climb on walls.
 They can save you from dangerous situations like falling off a cliff by just sticking to the wall and starting to climb.
 Normally, the climber boots will give the player a vertical speed of 0.19 bpt but using the sugar rush, the player can accelerate themselves to much greater speeds, below is a graph that describes the speed of the player over 11 seconds of climbing.
 
-![](https://imgur.com/undefined.png)
+![](https://imgur.com/2K2ryyj.png)
 
 The climber boots can only be obtained from the camper villager and cannot be crafted by any means. don't lose them!
 
