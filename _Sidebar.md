@@ -3,8 +3,8 @@
 ### Camping Tools  
 * [Reinforced Fishing Rod](https://github.com/itayfeder/modjam/wiki/Reinforced-Fishing-Rod)  
 * [Flask]()  
-* [Tent]() 
-* [Sleeping Bag]()  
+* [Tent](https://github.com/itayfeder/modjam/wiki/Tents) 
+* [Sleeping Bag](https://github.com/itayfeder/modjam/wiki/Sleeping-Bags)  
 ### Camping Gear  
 * [Hiker Suit](https://github.com/itayfeder/modjam/wiki/Hiker-Gear)
 * [Traveler Gear](https://github.com/itayfeder/modjam/wiki/Traveler-Gear)
