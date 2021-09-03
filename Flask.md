@@ -7,7 +7,6 @@ Flasks can be crafted, or bought from the [Camper Villager](https://github.com/i
 
 ### Usage  
 
-Flasks can currently only be filled with Potions.  
-Future Updates may include more liquids like Milk and Water.  
+Flasks can be filled with Potions or Milk.  
 
-To fill your Flask, pick up a potion from your inventory and right click with the selected potion on the flask.  
+To fill your Flask, pick up a stack of liquid (potion or milk bucket) from your inventory and right click with the selected potion on the flask.  
