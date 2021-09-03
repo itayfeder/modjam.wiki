@@ -12,7 +12,7 @@
 * [Traveler Gear](https://github.com/itayfeder/modjam/wiki/Traveler-Gear)  
 ### Items
 * [Marshmallows](https://github.com/itayfeder/modjam/wiki/Marshmallows)
-* []()
+* [Kettle (coffee and cocoa)]()
 * []()
 ### Blocks  
 * []()
